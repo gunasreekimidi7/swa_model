@@ -1,0 +1,1388 @@
+{
+  "questions": [
+    {
+      "round": "ROUND 1 — THAT'S SO ME",
+      "prompt": "What is your most unnecessary but absolutely essential talent?",
+      "options": [
+        "Remembering random movie dialogues",
+        "Making people laugh without trying",
+        "Finding the best food spots",
+        "Sleeping anywhere, anytime",
+        "Making playlists for literally everything",
+        "Overthinking things nobody else noticed"
+      ],
+      "weights": [
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 1 — THAT'S SO ME",
+      "prompt": "If your friends opened your phone right now (without warning), what would expose you the most?",
+      "options": [
+        "My search history",
+        "My saved Instagram reels",
+        "My 47 open tabs",
+        "My camera roll",
+        "My chats",
+        "Nothing. I'm an innocent citizen."
+      ],
+      "weights": [
+        [
+          0,
+          1,
+          1,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 1 — THAT'S SO ME",
+      "prompt": "What is something you can talk about for hours without getting bored?",
+      "options": [
+        "Movies, series and celebrity gossip",
+        "Music and artists",
+        "Life, people and random philosophical thoughts",
+        "Technology, gaming or cool ideas",
+        "Food, travel and experiences",
+        "Literally anything, I'm a yapper"
+      ],
+      "weights": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 1 — THAT'S SO ME",
+      "prompt": "Which of these feels most like your personal brand?",
+      "options": [
+        "The funny one",
+        "The calm one",
+        "The ambitious one",
+        "The unpredictable one",
+        "The caring one",
+        "The mysterious one"
+      ],
+      "weights": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 2 — PICK YOUR CHAOS",
+      "prompt": "Your life gets a movie title today. What would it be?",
+      "options": [
+        "Everything Everywhere All at Once",
+        "The Art of Doing Absolutely Nothing",
+        "Mission: Somehow Survive College",
+        "Main Character Energy",
+        "A Series of Unfortunate Wi-Fi Connections",
+        "Coming Soon... Still Figuring It Out"
+      ],
+      "weights": [
+        [
+          0,
+          2,
+          1,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 2 — PICK YOUR CHAOS",
+      "prompt": "You're given a free ticket for one of these. No conditions. Which one are you taking?",
+      "options": [
+        "A concert of my favourite artist",
+        "A solo trip to somewhere beautiful",
+        "A food tour across India",
+        "A front-row seat to my dream event",
+        "A week with my favourite people",
+        "A luxury stay with absolutely no responsibilities"
+      ],
+      "weights": [
+        [
+          2,
+          1,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          3,
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 2 — PICK YOUR CHAOS",
+      "prompt": "Your algorithm can only recommend one type of content for the next month. What are you choosing?",
+      "options": [
+        "Memes and relatable content",
+        "Music and edits",
+        "Self-growth and productivity",
+        "Travel and exploration",
+        "Movies, anime and series",
+        "Interesting facts and random rabbit holes"
+      ],
+      "weights": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          3,
+          1,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 2 — PICK YOUR CHAOS",
+      "prompt": "If you could instantly enter one fictional universe, which vibe are you picking?",
+      "options": [
+        "Harry Potter",
+        "Marvel",
+        "Studio Ghibli",
+        "An anime universe of my choice",
+        "A romantic movie universe",
+        "A world where money and stress don't exist"
+      ],
+      "weights": [
+        [
+          0,
+          1,
+          3,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 3 — YOUR VIBE",
+      "prompt": "What does your perfect free day look like?",
+      "options": [
+        "Sleeping and doing absolutely nothing",
+        "Going out with friends and creating chaos",
+        "Exploring somewhere new",
+        "Doing something productive and feeling accomplished",
+        "Doing whatever the mood decides"
+      ],
+      "weights": [
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 3 — YOUR VIBE",
+      "prompt": "Which fictional character's energy matches yours the most?",
+      "options": [
+        "The overthinker",
+        "The effortlessly cool one",
+        "The chaotic funny one",
+        "The quiet observer",
+        "The ambitious one"
+      ],
+      "weights": [
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 3 — YOUR VIBE",
+      "prompt": "What are you most likely to spend money on, even when you probably shouldn't?",
+      "options": [
+        "Food and snacks",
+        "Clothes and accessories",
+        "Experiences, trips and outings",
+        "Gadgets and technology",
+        "Random things I saw online at 2 AM"
+      ],
+      "weights": [
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 3 — YOUR VIBE",
+      "prompt": "Which 3 apps could you not survive a week without?",
+      "options": [
+        "Instagram",
+        "YouTube",
+        "Spotify",
+        "WhatsApp",
+        "Netflix or OTT apps",
+        "Other apps"
+      ],
+      "weights": [
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 4 — YOUR WORLD",
+      "prompt": "If ₹1 lakh suddenly landed in your account and you HAD to spend it on yourself, what would you do?",
+      "options": [
+        "Travel somewhere",
+        "Buy things I've been wanting",
+        "Upgrade my tech",
+        "Spend it on an experience",
+        "Save some and spend the rest"
+      ],
+      "weights": [
+        [
+          1,
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 4 — YOUR WORLD",
+      "prompt": "If you could instantly become amazing at one skill, what would you choose?",
+      "options": [
+        "Speaking confidently in front of anyone",
+        "Making money",
+        "Singing, dancing or performing",
+        "Coding or building cool stuff",
+        "Understanding people and their emotions",
+        "Something else"
+      ],
+      "weights": [
+        [
+          0,
+          3,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 4 — YOUR WORLD",
+      "prompt": "If your friends gave you a nickname based on your personality, what would it most likely be?",
+      "options": [
+        "The therapist friend",
+        "The walking meme",
+        "The planner",
+        "The ghost who replies three days later",
+        "The adventure starter",
+        "The overthinker"
+      ],
+      "weights": [
+        [
+          2,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 5 — THE REAL YOU",
+      "prompt": "What makes you feel the MOST like yourself?",
+      "options": [
+        "Being around my favourite people",
+        "Being alone and having my own space",
+        "Creating, performing or expressing myself",
+        "Achieving something I'm proud of",
+        "Trying new things and exploring"
+      ],
+      "weights": [
+        [
+          3,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 5 — THE REAL YOU",
+      "prompt": "What is one thing you wish you had more of in your life right now?",
+      "options": [
+        "Confidence",
+        "Peace of mind",
+        "Discipline",
+        "Genuine connections",
+        "Clarity about my future",
+        "Fun and adventure"
+      ],
+      "weights": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 5 — THE REAL YOU",
+      "prompt": "What is one thing you think people often misunderstand about you?",
+      "options": [
+        "I care more than I show",
+        "I'm quieter than I actually want to be",
+        "I joke around, but I take things seriously too",
+        "I need my own space; it doesn't mean I don't care",
+        "I am still figuring myself out"
+      ],
+      "weights": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 5 — THE REAL YOU",
+      "prompt": "If you could press one reset button in your life right now, what would you reset?",
+      "options": [
+        "My sleep schedule",
+        "My overthinking",
+        "My motivation",
+        "My social life",
+        "My habits and routine",
+        "Nothing. We move."
+      ],
+      "weights": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "round": "ROUND 5 — THE REAL YOU",
+      "prompt": "If your life had a tagline right now, which one would it be?",
+      "options": [
+        "We ball. Somehow.",
+        "Still loading...",
+        "Plot twists over plans.",
+        "Quietly becoming the person I dreamed of.",
+        "I have no idea what I'm doing, but I'm doing it.",
+        "Main character, questionable decisions."
+      ],
+      "weights": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "archetypes": [
+    {
+      "id": "human_playlist",
+      "name": "The Human Playlist",
+      "tagline": "You attach a soundtrack to practically everything.",
+      "p": [
+        55,
+        35,
+        90,
+        30,
+        80,
+        45
+      ],
+      "strength": "You can turn feelings and experiences into creative expression.",
+      "plot": "You may be great at feeling things deeply, but you don't have to decode every feeling immediately.",
+      "reflection": "What feeling have you been trying to put into words—or music—lately?",
+      "motto": "Some feelings deserve their own soundtrack."
+    },
+    {
+      "id": "unplanned_explorer",
+      "name": "The Unplanned Explorer",
+      "tagline": "The detour might actually be the destination.",
+      "p": [
+        65,
+        95,
+        45,
+        40,
+        45,
+        85
+      ],
+      "strength": "You seem energised by new experiences and possibilities.",
+      "plot": "Adventure is exciting; giving a few ideas time to grow can be just as exciting.",
+      "reflection": "What new thing could you try without needing it to be perfect?",
+      "motto": "Collect stories, not just plans."
+    },
+    {
+      "id": "silent_observer",
+      "name": "The Silent Observer",
+      "tagline": "You notice the details between the lines.",
+      "p": [
+        25,
+        40,
+        65,
+        35,
+        95,
+        35
+      ],
+      "strength": "You may notice subtle details and make space to think before reacting.",
+      "plot": "Your inner world is rich, but remember that people can't always guess what you're thinking.",
+      "reflection": "What is one thought you'd like to share instead of keeping to yourself?",
+      "motto": "Quiet doesn't mean empty."
+    },
+    {
+      "id": "beautiful_chaos",
+      "name": "The Beautiful Chaos",
+      "tagline": "Organised in dreams. Unpredictable in reality.",
+      "p": [
+        65,
+        85,
+        45,
+        40,
+        45,
+        95
+      ],
+      "strength": "You can bring spontaneity and fresh energy into everyday situations.",
+      "plot": "A spark is powerful; a little consistency can help it become something real.",
+      "reflection": "Which exciting idea deserves one small step this week?",
+      "motto": "Still figuring it out. Still making it interesting."
+    },
+    {
+      "id": "future_ceo",
+      "name": "The Future CEO (Loading...)",
+      "tagline": "Big ideas. A progress bar that has its own timeline.",
+      "p": [
+        40,
+        55,
+        75,
+        95,
+        60,
+        50
+      ],
+      "strength": "You appear to value learning, building and making progress.",
+      "plot": "You don't need to turn every interest into an achievement. Rest is part of the journey.",
+      "reflection": "What would progress look like if you stopped comparing your timeline?",
+      "motto": "Potential is great. Tiny steps are better."
+    },
+    {
+      "id": "human_wifi",
+      "name": "The Human Wi-Fi",
+      "tagline": "Somehow, you make connections everywhere.",
+      "p": [
+        95,
+        55,
+        40,
+        40,
+        45,
+        85
+      ],
+      "strength": "You may be good at bringing people together and making interactions feel lively.",
+      "plot": "You can be there for others without being available to everyone all the time.",
+      "reflection": "Who is someone you can connect with without feeling you need to entertain?",
+      "motto": "Connection is my favourite signal."
+    },
+    {
+      "id": "idea_machine",
+      "name": "The Idea Machine",
+      "tagline": "One thought. Five tabs. Three new projects.",
+      "p": [
+        45,
+        75,
+        95,
+        75,
+        55,
+        65
+      ],
+      "strength": "You may naturally see possibilities and enjoy creating or experimenting.",
+      "plot": "Not every idea needs to become a project. Choose the ones that matter to you.",
+      "reflection": "Which idea would you still care about if nobody saw the result?",
+      "motto": "Ideas everywhere. Pick one and play."
+    },
+    {
+      "id": "peace_collector",
+      "name": "The Peace Collector",
+      "tagline": "Quiet moments are not wasted moments.",
+      "p": [
+        35,
+        35,
+        45,
+        45,
+        95,
+        30
+      ],
+      "strength": "You seem to value space, calm and choosing what deserves your energy.",
+      "plot": "Protecting your peace can include asking for help or making room for connection.",
+      "reflection": "What could you make a little quieter in your week?",
+      "motto": "Peace is a priority, not a prize."
+    },
+    {
+      "id": "walking_meme",
+      "name": "The Walking Meme",
+      "tagline": "The group chat would be a quieter place without you.",
+      "p": [
+        85,
+        50,
+        45,
+        35,
+        40,
+        95
+      ],
+      "strength": "Humour may help you connect and make everyday moments lighter.",
+      "plot": "You don't always need to turn things into a joke; your sincere side belongs too.",
+      "reflection": "When was the last time you let someone see your serious side?",
+      "motto": "Laugh often. Be real, too."
+    },
+    {
+      "id": "spotlight_soul",
+      "name": "The Spotlight Soul",
+      "tagline": "Expression is one of your favourite ways to exist.",
+      "p": [
+        75,
+        55,
+        95,
+        70,
+        45,
+        70
+      ],
+      "strength": "You may feel energised when expressing yourself and sharing what you create.",
+      "plot": "You can shine without needing every room to notice you.",
+      "reflection": "What would you express or create just for the joy of it?",
+      "motto": "Make room for your voice."
+    },
+    {
+      "id": "soft_strategist",
+      "name": "The Soft Strategist",
+      "tagline": "A little vision, a little reflection, a lot of tabs.",
+      "p": [
+        40,
+        45,
+        60,
+        85,
+        90,
+        35
+      ],
+      "strength": "You seem to pair thoughtful reflection with a desire to make progress.",
+      "plot": "Planning can help, but sometimes the next step is simply trying.",
+      "reflection": "What is one plan you could test instead of perfecting?",
+      "motto": "Thoughtful moves count as moves."
+    },
+    {
+      "id": "experience_collector",
+      "name": "The Experience Collector",
+      "tagline": "Memories are your favourite kind of currency.",
+      "p": [
+        80,
+        90,
+        75,
+        45,
+        50,
+        70
+      ],
+      "strength": "You seem to value shared moments, exploration and stories to remember.",
+      "plot": "Experiences can be meaningful even when they're small, local or unplanned.",
+      "reflection": "What simple experience would you like to make time for soon?",
+      "motto": "Be present for your own story."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Local secrets and Python environment
+.env
+**/.env
+.venv/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+**/.pytest_cache/
+*.py[cod]
