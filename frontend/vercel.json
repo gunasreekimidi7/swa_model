@@ -1,7 +1,7 @@
 {
   "rewrites": [
     { "source": "/", "destination": "/index.html" },
-    { "source": "/api/:path*", "destination": "https://YOUR-SWA-API.onrender.com/api/:path*" }
+    { "source": "/api/:path*", "destination": "https://swa-model.onrender.com/api/:path*" }
   ],
   "headers": [
     { "source": "/(.*)", "headers": [

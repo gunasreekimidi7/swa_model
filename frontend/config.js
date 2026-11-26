@@ -1,6 +1,6 @@
 /* Replace placeholders only with SWA-owned contact and social links. */
 window.SWA_CONFIG = Object.freeze({
-  apiUrl: "http://localhost:8001",
+  apiUrl: "",
   websiteUrl: "",
   quizVersion: "v1.0",
   modelVersion: "swa-model-v1",
